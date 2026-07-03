@@ -8,6 +8,7 @@ import 'providers/turno_provider.dart';
 import 'screens/auth/login_screen.dart';
 import 'screens/admin/admin_dashboard.dart';
 import 'screens/agente/agente_dashboard.dart';
+import 'core/theme/app_theme.dart';
 
 void main() {
   runApp(
@@ -37,14 +38,16 @@ class TurniPP extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      debugShowCheckedModeBanner: false,
-      title: "TurniPP",
-      initialRoute: "/",
-      routes: {
-        "/": (_) => const LoginScreen(),
-        "/admin": (_) => const AdminDashboard(),
-        "/agente": (_) => const AgenteDashboard(),
-      },
+  debugShowCheckedModeBanner: false,
+  title: "TurniPP",
+  theme: AppTheme.light,
+  initialRoute: "/",
+  routes: {
+    "/": (_) => const LoginScreen(),
+    "/admin": (_) => const AdminDashboard(),
+    "/agente": (_) => const AgenteDashboard(),
+  },
+);
     );
   }
 }
